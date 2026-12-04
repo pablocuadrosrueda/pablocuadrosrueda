@@ -28,15 +28,15 @@
 ## Estadísticas
  
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=pablocuadrosrueda&show_icons=true&theme=default&hide_border=true" alt="Estadísticas de GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pablocuadrosrueda&layout=compact&hide_border=true" alt="Lenguajes más usados" />
+  <img height="180" src="https://raw.githubusercontent.com/pablocuadrosrueda/pablocuadrosrueda/main/profile-summary-card-output/default/3-stats.svg" alt="Estadísticas de GitHub" />
+  <img height="180" src="https://raw.githubusercontent.com/pablocuadrosrueda/pablocuadrosrueda/main/profile-summary-card-output/default/2-most-commit-language.svg" alt="Lenguajes con más commits" />
 </p>
  
 ## Contacto
  
 <!-- Añade aquí tus enlaces, por ejemplo:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](TU_URL_DE_LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:TU_CORREO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pablocuadrosrueda/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pablocuadrosrueda@gmail.com)
 -->
  
 ---
